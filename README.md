@@ -75,7 +75,7 @@ Deploying-a-Scalable-ML-Pipeline-with-FastAPI/
 ├── environment.yml
 ├── requirements.txt
 └── README.md
-
+```
 
 ## Dataset Availability and Reproducibility
 
