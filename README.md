@@ -49,6 +49,7 @@ Deploying-a-Scalable-ML-Pipeline-with-FastAPI/
 │
 ├── data/
 │   ├── .gitignore
+|   ├── census.csv
 │   └── census.csv.dvc
 │
 ├── ml/
@@ -74,3 +75,19 @@ Deploying-a-Scalable-ML-Pipeline-with-FastAPI/
 ├── environment.yml
 ├── requirements.txt
 └── README.md
+
+
+## Dataset Availability and Reproducibility
+
+The U.S. Census Income dataset (`census.csv`) is included directly in the repository under the `data/` directory.
+
+The dataset is available when cloning the repository. A separate DVC remote or external download is not required to access the training data.
+
+DVC is also configured to track the dataset through `data/census.csv.dvc`.
+
+### Reproducing Model Training
+
+After cloning the repository and installing the required dependencies, run:
+
+```bash
+python train_model.py
