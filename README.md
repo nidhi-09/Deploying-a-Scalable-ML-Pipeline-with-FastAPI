@@ -30,18 +30,26 @@ The project demonstrates an end-to-end machine learning workflow, including data
 - Flake8
 - Git and GitHub
 - GitHub Actions
+- DVC
 
 ## Project Structure
 
 ```text
 Deploying-a-Scalable-ML-Pipeline-with-FastAPI/
 │
+├── .dvc/
+│   ├── .gitignore
+│   └── config
+│
+├── .dvcignore
+│
 ├── .github/
 │   └── workflows/
 │       └── manual.yml
 │
 ├── data/
-│   └── census.csv
+│   ├── .gitignore
+│   └── census.csv.dvc
 │
 ├── ml/
 │   ├── __init__.py
@@ -53,6 +61,9 @@ Deploying-a-Scalable-ML-Pipeline-with-FastAPI/
 │   └── model.pkl
 │
 ├── screenshots/
+│   ├── continuous_integration.png
+│   ├── local_api.png
+│   └── unit_test.png
 │
 ├── main.py
 ├── local_api.py
